@@ -452,7 +452,7 @@ const repositories = {
 ## 📈 Contribution Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dhuruvandb&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&hide_border=true" width="100%"/>
+  <img src="https://github.pumbas.net/api/contributions/dhuruvandb" width="100%"/>
 </div>
 
 ---
