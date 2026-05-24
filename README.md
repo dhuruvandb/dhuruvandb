@@ -25,7 +25,7 @@
 ```typescript
 const dhuruvan = {
   location: "United Arab Emirates 🇦🇪",
-  from: "Madurai,Tamil Nadu,India 🇮🇳"
+  from: "Madurai, Tamil Nadu, India 🇮🇳",
   currentRole: "Software Engineer II @ Bayer",
   previousRoles: ["Lead Engineer @ HCLTech", "Systems Engineer @ TCS"],
   education: "B.E. in Electrical & Electronics Engineering",
@@ -64,7 +64,8 @@ Technical Excellence:
   ✅ Cloud Native: AWS, Microservices Architecture
   ✅ Problem Solver: DSA, System Design, LLD/HLD
 
-Soft Skills: ✅ Agile Team Collaboration
+Soft Skills:
+  ✅ Agile Team Collaboration
   ✅ Product-Minded Engineering
   ✅ User-Centric Design Thinking
   ✅ Rapid Learning & Adaptation
@@ -160,81 +161,56 @@ Soft Skills: ✅ Agile Team Collaboration
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="100%" valign="top">
 
-### 💰 [EMI And Expense Calculator](https://github.com/dhuruvandb/EMI-And-Expense-calculator)
+### ⚡ [Zero Config CLI](https://github.com/dhuruvandb/zero-config-cli)
 
 <div align="center">
   
-[![EMI Calculator](https://img.shields.io/badge/Live_Demo-Visit_Now-success?style=for-the-badge&logo=vercel)](https://github.com/dhuruvandb/EMI-And-Expense-calculator)
-[![Stars](https://img.shields.io/github/stars/dhuruvandb/EMI-And-Expense-calculator?style=for-the-badge&logo=github)](https://github.com/dhuruvandb/EMI-And-Expense-calculator/stargazers)
-[![Forks](https://img.shields.io/github/forks/dhuruvandb/EMI-And-Expense-calculator?style=for-the-badge&logo=github)](https://github.com/dhuruvandb/EMI-And-Expense-calculator/network/members)
+[![npm version](https://img.shields.io/badge/npm-v1.0.6-cb3837?style=for-the-badge&logo=npm)](https://www.npmjs.com/package/zero-config-cli)
+[![Stars](https://img.shields.io/github/stars/dhuruvandb/zero-config-cli?style=for-the-badge&logo=github)](https://github.com/dhuruvandb/zero-config-cli/stargazers)
+[![Forks](https://img.shields.io/github/forks/dhuruvandb/zero-config-cli?style=for-the-badge&logo=github)](https://github.com/dhuruvandb/zero-config-cli/network/members)
+[![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](https://github.com/dhuruvandb/zero-config-cli/blob/main/LICENSE)
 
 </div>
 
 **🎯 What It Does:**
-A comprehensive financial management tool that helps users calculate EMI (Equated Monthly Installments) and track expenses efficiently. Perfect for personal finance management!
+A powerful CLI that generates **production-ready full-stack projects from your terminal** in under 30 seconds — zero configuration required. Pick your stack and start coding real features on day one.
+
+```
+npx zero-config-cli my-project
+```
 
 **✨ Key Features:**
 
-- 📊 Accurate EMI calculations with detailed breakdowns
-- 💸 Expense tracking and categorization
-- 📈 Visual analytics and insights
-- 🎨 Clean, intuitive user interface
-- 📱 Responsive design for all devices
+- 🎯 **28 distinct stack combinations** — 4 frontends × 3 backends × 7 databases
+- 🔐 **JWT authentication** built-in (access + refresh tokens with rotation)
+- 🗄️ **Prisma ORM** pre-configured with your chosen database
+- 📝 **Full CRUD operations** with ownership verification
+- 🧪 **Pre-written tests** (auth flow, CRUD, edge cases, auth guards)
+- 🐳 **Docker-ready** — Each template ships with a production Dockerfile
+- 🎨 **Interactive prompts** with beautiful CLI UI via `@clack/prompts`
 
 **🛠️ Built With:**
 
-- React.js for dynamic UI
-- Modern JavaScript (ES6+)
-- CSS3 for styling
-- Chart libraries for visualizations
+- Node.js + TypeScript for the CLI engine
+- Commander.js + @clack/prompts for the interactive terminal experience
+- 7 production-grade templates (React, Angular, Vue, Next.js, Express, NestJS, Fastify)
+
+**📊 Impact:**
+
+| Activity | Manual Setup | With CLI |
+|---|---|---|
+| Project scaffolding + configs | ~125 min | **~30 seconds** |
+| **Time saved per project** | | **~124 minutes** ⏱️ |
 
 **🌟 Why It Stands Out:**
 
-- Solves real-world financial planning problems
-- User-friendly interface with smooth UX
-- Production-ready code architecture
-- Great example of practical application development
-
-</td>
-<td width="50%" valign="top">
-
-### ⚙️ [Zero Config](https://github.com/dhuruvandb/zero-config)
-
-<div align="center">
-  
-[![Zero Config](https://img.shields.io/badge/Live_Demo-Visit_Now-success?style=for-the-badge&logo=vercel)](https://github.com/dhuruvandb/zero-config)
-[![Stars](https://img.shields.io/github/stars/dhuruvandb/zero-config?style=for-the-badge&logo=github)](https://github.com/dhuruvandb/zero-config/stargazers)
-[![Forks](https://img.shields.io/github/forks/dhuruvandb/zero-config?style=for-the-badge&logo=github)](https://github.com/dhuruvandb/zero-config/network/members)
-
-</div>
-
-**🎯 What It Does:**
-A powerful zero-configuration setup tool that streamlines development workflows. No complex configurations needed - just plug and play!
-
-**✨ Key Features:**
-
-- 🚀 Zero configuration required
-- ⚡ Lightning-fast setup process
-- 🔧 Developer-friendly workflow
-- 📦 Modern tooling integration
-- 🎯 Best practices out of the box
-
-**🛠️ Built With:**
-
-- Node.js ecosystem
-- Modern build tools
-- Smart defaults and conventions
-- Automated configuration handling
-
-**🌟 Why It Stands Out:**
-
-- Eliminates tedious setup time
-- Follows industry best practices
-- Developer experience focused
-- Perfect for rapid prototyping
-- Shows deep understanding of tooling
+- Solves a real pain point developers face every time they start a new project
+- Comprehensive full-stack generation unlike any other tool
+- Works offline with local templates, online via GitHub fallback
+- Published on npm — truly production-ready
+- Demonstrates deep expertise in CLI tooling, TypeScript, and automation
 
 </td>
 </tr>
@@ -242,14 +218,15 @@ A powerful zero-configuration setup tool that streamlines development workflows.
 
 <div align="center">
 
-### 💡 These projects demonstrate my ability to:
+### 💡 This project demonstrates my ability to:
 
-✅ Build production-ready applications from scratch  
-✅ Focus on user experience and practical problem-solving  
-✅ Write clean, maintainable, and scalable code  
-✅ Implement modern development practices
+✅ Build and publish production-ready npm packages  
+✅ Create developer tools that solve real-world problems  
+✅ Architect complex multi-template generation systems  
+✅ Deliver polished CLI experiences with thoughtful UX  
+✅ Write clean, maintainable, and testable TypeScript
 
-**⭐ Star these repositories if you find them useful!**
+**⭐ Star this repository if you find it useful!**
 
 </div>
 
@@ -285,10 +262,10 @@ My repositories showcase **production-grade code** that solves actual business p
 
 **💼 Portfolio-Worthy Projects**
 
-- E-commerce platforms with full functionality
-- Data validation and comparison tools
-- AI-powered product management systems
-- Responsive, user-centric UI/UX implementations
+- Full-stack project generator with 28 stack combinations
+- CLI tooling with npm publishing and CI/CD
+- TypeScript ecosystems with comprehensive test coverage
+- Docker-ready microservices architecture
 
 </td>
 </tr>
@@ -298,35 +275,34 @@ My repositories showcase **production-grade code** that solves actual business p
 
 ```javascript
 const repositories = {
-  fullStackApps: {
-    technologies: ["React", "Node.js", "MongoDB", "PostgreSQL"],
-    highlights: "Complete CRUD operations, Authentication, Real-time features",
+  cliTools: {
+    technologies: ["Node.js", "TypeScript", "Commander.js", "@clack/prompts"],
+    highlights: "Published npm package, interactive prompts, offline support, 28 stack combos",
   },
-  performanceTools: {
-    technologies: ["React", "Redux", "Optimization Techniques"],
-    highlights:
-      "File validation, Data comparison, 25-40% accuracy improvements",
+  fullStackTemplates: {
+    technologies: ["React", "Angular", "Vue.js", "Next.js", "Express", "NestJS", "Fastify"],
+    highlights: "JWT auth, Prisma ORM, CRUD operations, Docker, pre-written tests",
   },
   modernWebDev: {
     technologies: ["Next.js", "TypeScript", "Prisma", "NestJS"],
     highlights: "AI integration, Microservices, Cloud deployment",
   },
-  uiUxShowcase: {
-    technologies: ["React", "CSS3", "Responsive Design"],
-    highlights: "Beautiful interfaces, Seamless user experience",
+  devTooling: {
+    technologies: ["TypeScript", "Vitest", "Prisma ORM"],
+    highlights: "Template generation, file copying, regex-based config swapping",
   },
 };
 ```
 
 **💡 What You'll Learn from My Code:**
 
-- ✅ How to structure scalable full-stack applications
-- ✅ Best practices for React and Redux state management
-- ✅ Efficient database design and query optimization
-- ✅ REST API design and implementation
-- ✅ Authentication and security patterns
-- ✅ Performance optimization techniques
-- ✅ Responsive and accessible UI development
+- ✅ How to build and publish CLI tools to npm
+- ✅ How to architect a multi-template generation system
+- ✅ Best practices for TypeScript project structures
+- ✅ JWT authentication patterns with token rotation
+- ✅ Prisma ORM configuration and provider swapping
+- ✅ Docker multi-stage builds for production deployment
+- ✅ Comprehensive testing strategies (unit tests, edge cases)
 
 ---
 
@@ -334,13 +310,13 @@ const repositories = {
 
 <div align="center">
 
-| 🎯 Achievement               | 📈 Impact                     | 🏢 Company |
-| ---------------------------- | ----------------------------- | ---------- |
-| **Outcome Flow Launch**      | ~1,000 users in Week 1        | HCLTech    |
-| **Hackathon Winner**         | Career Advancement to Bayer   | HCLTech    |
-| **File Validation Tool**     | 25% error reduction           | TCS        |
-| **Data Comparison Tool**     | 40% accuracy improvement      | TCS        |
-| **Performance Optimization** | Faster load times across apps | TCS        |
+| 🎯 Achievement | 📈 Impact | 🏢 Company |
+|---|---|---|
+| **Outcome Flow Launch** | ~1,000 users in Week 1 | HCLTech |
+| **Hackathon Winner** | Career Advancement to Bayer | HCLTech |
+| **File Validation Tool** | 25% error reduction | TCS |
+| **Data Comparison Tool** | 40% accuracy improvement | TCS |
+| **Performance Optimization** | Faster load times across apps | TCS |
 
 </div>
 
